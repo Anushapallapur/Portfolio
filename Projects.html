@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 30px;
+  background-color: #0d6efd;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  transition: background 0.3s ease;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+.nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+#projects {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #0d6efd;
+}
+
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.project-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.tools {
+  color: #555;
+  font-size: 14px;
+}
+.project-images {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.project-images img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.project-images img:hover {
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .project-images {
+    justify-content: center;
+  }
+
+  .project-images img {
+    max-width: 100%;
+  }
+}
+
+.footer {
+  background: #0d6efd;
+  color: #fff;
+  margin-top: 60px;
+}
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.footer p {
+  font-size: 14px;
+}
+.footer-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.footer-links span {
+  font-size: 14px;
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+}
+.footer-links a:hover {
+  opacity: 0.7;
+}
+.linkedin-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;       
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.linkedin-link:hover {
+  opacity: 0.8;
+}
+
+.linkedin-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.github-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;       
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.github-link:hover {
+  opacity: 0.8;
+}
+
+.github-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+  <div class="logo">Portfolio</div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+  </div>
+</nav>
+  <section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="project-card">
+      <h3>Fake News & Hate Speech Detection</h3>
+      <p>
+        A machine learning–based web application that analyzes text to detect
+        fake news and hate speech using NLP and LSTM models.
+      </p>
+      <p class="tools">
+        <strong>Tools:</strong> Python, NLP, LSTM, TensorFlow, Flask, HTML, CSS
+      </p>
+
+      <div class="project-images">
+        <img src="fake_hateSpeech.jpg" alt="">
+        <img src="fakeNews.jpg" alt="">
+        <img src="hateNews.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h3>Temperature Converter Application</h3>
+      <p>
+        Converts temperature values between Celsius, Fahrenheit, and Kelvin
+        with real-time calculations.
+      </p>
+      <p class="tools">
+        <strong>Tools:</strong> HTML, CSS, JavaScript
+      </p>
+
+      <div class="project-images">
+        <img src="temp1.png" alt="">
+        <img src="temp2.png" alt="">
+        <img src="temp3.png" alt="">
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h3>Landing Page</h3>
+      <p>
+        A responsive landing page with a modern layout and clear call-to-action
+        sections.
+      </p>
+      <p class="tools">
+        <strong>Tools:</strong> HTML, CSS
+      </p>
+
+      <div class="project-images">
+        <img src="land1.png" alt="">
+        <img src="land2.png" alt="">
+        <img src="land3.png" alt="">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-content">
+    <p>Email:anusha73489@gmail.com</p>
+
+    <div class="footer-links">
+      <span>📞 +917348-909-349</span>
+     <a href="https://linkedin.com/in/anusha-pallapur-10103b283" target="_blank"   class="linkedin-link"><img src="linkedin_symbol.png" alt="LinkedIn" class="linkedin-icon">LinkedIn</img></a>
+      <a href="https://github.com/Anushapallapur" target="_blank" class="github-link"><img src="gitHub.png" alt="GitHub" class="github-icon">GitHub</img></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

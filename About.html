@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 30px;
+  background-color: #0d6efd;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  transition: background 0.3s ease;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.About {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+.About h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #6f42c1;
+  margin-bottom: 25px;
+}
+
+
+.About p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #333;
+  text-align: justify;
+}
+
+.About:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+}
+@media (max-width: 768px) {
+  .About {
+    padding: 30px 20px;
+    margin: 40px 15px;
+  }
+
+  .About h2 {
+    font-size: 1.6rem;
+  }
+
+  .About p {
+    font-size: 1rem;
+    text-align: left;
+  }
+}
+
+.footer {
+  background: #0d6efd;
+  color: #fff;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer p {
+  font-size: 14px;
+}
+.footer-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-links span {
+  font-size: 14px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+}
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+.linkedin-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;       
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.linkedin-link:hover {
+  opacity: 0.8;
+}
+
+.linkedin-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.github-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;       
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.github-link:hover {
+  opacity: 0.8;
+}
+
+.github-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+  
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+.navbar {
+  animation: slideDown 0.8s ease-in-out;
+}
+
+
+.About {
+  animation: fadeUp 1s ease-in-out;
+}
+
+
+.About h2 {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+
+.About p {
+  animation: fadeUp 1.3s ease-in-out;
+}
+
+.footer {
+  animation: fadeUp 1.2s ease-in-out;
+}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+  <div class="logo">Portfolio</div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+  </div>
+</nav>
+    <div class="About">
+        <h2>About Me</h2><br><br>
+       <p>
+    I am a Full Stack Developer student currently undergoing an internship,
+    where I am gaining hands-on experience in developing web applications
+    using HTML, CSS, JavaScript, Java, Spring Framework, and SQL. I enjoy
+    building responsive user interfaces as well as working on back-end logic
+    and database integration.
+  </p>
+  <p>
+    During my learning journey, I have worked on academic and mini projects
+    such as Fake News and Hate Speech Detection, Temperature Converter
+    Application, and responsive landing pages. These projects helped me
+    understand the complete software development lifecycle, from designing
+    the UI to implementing functionality.
+  </p>
+  <p>
+    I am passionate about learning new technologies, improving my
+    problem-solving skills, and applying my knowledge to real-world projects.
+    I am looking for opportunities where I can grow as a developer and
+    contribute effectively to a development team.
+  </p>
+
+    </div>
+
+    <footer class="footer">
+  <div class="footer-content">
+    <p>Email:anusha73489@gmail.com</p>
+
+    <div class="footer-links">
+      <span>📞 +917348-909-349</span>
+     <a href="https://linkedin.com/in/anusha-pallapur-10103b283" target="_blank"   class="linkedin-link"><img src="linkedin_symbol.png" alt="LinkedIn" class="linkedin-icon">LinkedIn</img></a>
+      <a href="https://github.com/Anushapallapur" target="_blank" class="github-link"><img src="gitHub.png" alt="GitHub" class="github-icon">GitHub</img></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
